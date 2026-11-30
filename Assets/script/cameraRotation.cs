@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 public class cameraRotation : MonoBehaviour
 {
     public Transform cameraHolder;
