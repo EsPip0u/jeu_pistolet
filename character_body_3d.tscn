@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bi1ha2cdrd1jk"]
+
+[ext_resource type="Script" uid="uid://ckb5hha1ckeqf" path="res://script/CharacterBody3d.cs" id="1_kvwnv"]
+[ext_resource type="Script" uid="uid://d13786m8nrua3" path="res://label.gd" id="2_fb3t6"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8lnjg"]
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=1339257197]
+script = ExtResource("1_kvwnv")
+mouseSensitivity = 0.2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1984160193]
+shape = SubResource("CapsuleShape3D_8lnjg")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1896587316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.37612957, 0)
+fov = 60.0
+
+[node name="Label" type="Label" parent="Camera3D" unique_id=74368086]
+offset_right = 40.0
+offset_bottom = 23.0
+script = ExtResource("2_fb3t6")
