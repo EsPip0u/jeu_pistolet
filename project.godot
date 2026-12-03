@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="jeu pistolet"
-run/main_scene="uid://bc5oddl12cf66"
+run/main_scene="uid://jn18juufip73"
 config/features=PackedStringArray("4.7", "C#", "Forward Plus")
 config/icon="res://icon.svg"
 

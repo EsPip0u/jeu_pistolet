@@ -1,7 +1,7 @@
 using Godot;
 using System;
 
-public partial class CharacterBody3d : CharacterBody3D
+public partial class Player : CharacterBody3D
 {
 	// mouvement
 	public float Speed = 5.0f;

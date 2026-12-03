@@ -1,39 +1,20 @@
 [gd_scene format=3 uid="uid://bc5oddl12cf66"]
 
-[ext_resource type="PackedScene" uid="uid://bi1ha2cdrd1jk" path="res://character_body_3d.tscn" id="1_a202f"]
-
-[sub_resource type="CSharpScript" id="CSharpScript_a202f"]
-script/source = "using Godot;
-using System;
-
-public partial class Node3d : Node3D
-{
-	// Called when the node enters the scene tree for the first time.
-	public override void _Ready()
-	{
-	}
-
-	// Called every frame. 'delta' is the elapsed time since the previous frame.
-	public override void _Process(double delta)
-	{
-	}
-}
-"
+[ext_resource type="PackedScene" uid="uid://bi1ha2cdrd1jk" path="res://scenes/player.tscn" id="1_ijlhg"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a202f"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 
-[sub_resource type="Sky" id="Sky_noarx"]
+[sub_resource type="Sky" id="Sky_ijlhg"]
 sky_material = SubResource("ProceduralSkyMaterial_a202f")
 
 [sub_resource type="Environment" id="Environment_a0tk4"]
 background_mode = 2
-sky = SubResource("Sky_noarx")
+sky = SubResource("Sky_ijlhg")
 glow_enabled = true
 
 [node name="Node3D" type="Node3D" unique_id=2098931326]
-script = SubResource("CSharpScript_a202f")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=984265664]
 environment = SubResource("Environment_a0tk4")
@@ -42,10 +23,15 @@ environment = SubResource("Environment_a0tk4")
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
 shadow_enabled = true
 
-[node name="CharacterBody3D" parent="." unique_id=1339257197 instance=ExtResource("1_a202f")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08988714, 4.22197, -0.677316)
-
-[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=719117718]
+[node name="Sol" type="CSGBox3D" parent="." unique_id=719117718]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23530197, 0.0057801604, -1.2740479)
 use_collision = true
 size = Vector3(91.33276, 0.61279297, 94.42096)
+
+[node name="cube" type="CSGBox3D" parent="." unique_id=312869722]
+transform = Transform3D(-0.5267009, 0, 0.8500506, 0, 1, 0, -0.8500506, 0, -0.5267009, 25.21241, 2.798214, -25.25388)
+use_collision = true
+size = Vector3(35.076508, 6.397064, 22.972351)
+
+[node name="player" parent="." unique_id=1339257197 instance=ExtResource("1_ijlhg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.8934193, 0)
