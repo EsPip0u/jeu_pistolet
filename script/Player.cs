@@ -20,6 +20,9 @@ public partial class Player : CharacterBody3D
 		{
 			RotateY(Mathf.DegToRad(-mouseMotion.Relative.X * mouseSensitivity));
 			camera.RotateX(Mathf.DegToRad(-mouseMotion.Relative.Y * mouseSensitivity));
+			Vector3 rot = camera.Rotation;
+			rot.X = Mathf.Clamp(rot.X, Mathf.DegToRad(-89), Mathf.DegToRad(89));
+			camera.Rotation = rot;
 		}
 	}
 	// mouvement
@@ -41,7 +44,6 @@ public partial class Player : CharacterBody3D
 		}
 		float targetFov = Input.IsActionPressed("run") ? 80f : 60f;
 		camera.Fov = Mathf.Lerp(camera.Fov, targetFov, (float)delta * 8f);
-		// Handle Jump.
 		if (Input.IsActionJustPressed("jump") && IsOnFloor())
 		{
 			velocity.Y = JumpVelocity;
