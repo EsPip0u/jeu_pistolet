@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://i548kdjy5atp"]
+
+[ext_resource type="Script" uid="uid://b3did7tribnil" path="res://script/InGameMenu.cs" id="1_30mt3"]
+
+[node name="Control" type="Control" unique_id=270649275 node_paths=PackedStringArray("menu")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_30mt3")
+menu = NodePath(".")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1359092244]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -113.0
+offset_top = -66.5
+offset_right = 113.0
+offset_bottom = 66.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="back to game" type="Button" parent="VBoxContainer" unique_id=1687405971]
+layout_mode = 2
+text = "back to game"
+
+[node name="main menu" type="Button" parent="VBoxContainer" unique_id=532629514]
+layout_mode = 2
+text = "main menu"
+
+[node name="restart level" type="Button" parent="VBoxContainer" unique_id=1351947681]
+layout_mode = 2
+text = "restert level"
+
+[connection signal="pressed" from="VBoxContainer/back to game" to="." method="_on_back_to_game_pressed"]
+[connection signal="pressed" from="VBoxContainer/main menu" to="." method="_on_main_menu_pressed"]
+[connection signal="pressed" from="VBoxContainer/restart level" to="." method="_on_restart_level_pressed"]

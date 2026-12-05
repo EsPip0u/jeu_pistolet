@@ -12,7 +12,6 @@ public partial class Player : CharacterBody3D
 	private float fov = 60f;
 	public override void _Ready()
 	{
-		Input.MouseMode = Input.MouseModeEnum.Captured;
 		camera = GetNode<Camera3D>("Camera3D");
 	}
 	public override void _Input(InputEvent @event)
@@ -21,15 +20,6 @@ public partial class Player : CharacterBody3D
 		{
 			RotateY(Mathf.DegToRad(-mouseMotion.Relative.X * mouseSensitivity));
 			camera.RotateX(Mathf.DegToRad(-mouseMotion.Relative.Y * mouseSensitivity));
-		}
-		if (Input.IsActionJustPressed("ui_cancel"))
-		{
-			if (Input.IsActionJustPressed("ui_cancel"))
-			{
-				Input.MouseMode = Input.MouseMode == Input.MouseModeEnum.Captured
-				? Input.MouseModeEnum.Visible
-				: Input.MouseModeEnum.Captured;
-			}
 		}
 	}
 	// mouvement

@@ -4,12 +4,12 @@ using System.Collections.Generic;
 
 public partial class LevelSelect : Control
 {
-	public Dictionary<int, (string, string)> listeLevels { get; set; } = new()
+	static public Dictionary<int, (string, string)> listeLevels { get; set; } = new()
 	{
 		{1, ("niveau 1", "res://scenes/level/lvl1.tscn") },
 		{2, ("niveau 2", "res://scenes/level/lvl2.tscn") }
 	};
-	public int currentLevel = 1;
+	static public int currentLevel = 1;
 	[Export] private Label levelName;
 	public override void _Ready()
 	{

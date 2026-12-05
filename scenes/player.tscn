@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bi1ha2cdrd1jk"]
 
 [ext_resource type="Script" uid="uid://ckb5hha1ckeqf" path="res://script/Player.cs" id="1_kvwnv"]
+[ext_resource type="PackedScene" uid="uid://i548kdjy5atp" path="res://scenes/menu/inGameMenu.tscn" id="2_g2els"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8lnjg"]
 
@@ -14,3 +15,5 @@ shape = SubResource("CapsuleShape3D_8lnjg")
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1896587316]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.37612957, 0)
 fov = 60.0
+
+[node name="Control" parent="." unique_id=270649275 instance=ExtResource("2_g2els")]
