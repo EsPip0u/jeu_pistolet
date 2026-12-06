@@ -19,6 +19,94 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
+[node name="options" type="VBoxContainer" parent="." unique_id=1510548537]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -183.75
+offset_top = -202.0
+offset_right = 183.75
+offset_bottom = 202.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 40
+
+[node name="sound" type="VBoxContainer" parent="options" unique_id=314416569]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="sound settings" type="Label" parent="options/sound" unique_id=766143387]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "sound settings"
+
+[node name="global volume" type="HBoxContainer" parent="options/sound" unique_id=1206517659]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="options/sound/global volume" unique_id=600334459]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "global volume "
+
+[node name="globalVolume" type="HSlider" parent="options/sound/global volume" unique_id=2030348755]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.1
+value = 1.0
+
+[node name="music" type="HBoxContainer" parent="options/sound" unique_id=1440173266]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="options/sound/music" unique_id=1167306626]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "music"
+
+[node name="music" type="HSlider" parent="options/sound/music" unique_id=4285787]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.1
+value = 1.0
+
+[node name="sound effect" type="HBoxContainer" parent="options/sound" unique_id=2032226716]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="options/sound/sound effect" unique_id=596500929]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "sound effect"
+
+[node name="soundEffect" type="HSlider" parent="options/sound/sound effect" unique_id=100115612]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.1
+value = 1.0
+
+[node name="graphics" type="VBoxContainer" parent="options" unique_id=179301344]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="graphics settings" type="Label" parent="options/graphics" unique_id=1893484486]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "graphics settings"
+
+[node name="fullscreen" type="HBoxContainer" parent="options/graphics" unique_id=1962426397]
+layout_mode = 2
+
+[node name="fullscreen" type="CheckButton" parent="options/graphics/fullscreen" unique_id=1603892185]
+layout_mode = 2
+text = "fullscreen "
+
 [node name="back" type="Button" parent="." unique_id=1620548025]
 layout_mode = 1
 anchors_preset = 2
@@ -28,6 +116,10 @@ offset_top = -43.0
 offset_right = 175.0
 grow_vertical = 0
 theme_override_font_sizes/font_size = 25
-text = "<- main menu"
+text = "back"
 
+[connection signal="value_changed" from="options/sound/global volume/globalVolume" to="." method="_on_global_volume_value_changed"]
+[connection signal="value_changed" from="options/sound/music/music" to="." method="_on_music_value_changed"]
+[connection signal="value_changed" from="options/sound/sound effect/soundEffect" to="." method="_on_sound_effect_value_changed"]
+[connection signal="toggled" from="options/graphics/fullscreen/fullscreen" to="." method="_on_fullscreen_toggled"]
 [connection signal="pressed" from="back" to="." method="_on_back_pressed"]

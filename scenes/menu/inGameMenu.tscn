@@ -37,7 +37,7 @@ text = "main menu"
 
 [node name="restart level" type="Button" parent="VBoxContainer" unique_id=1351947681]
 layout_mode = 2
-text = "restert level"
+text = "restart level"
 
 [connection signal="pressed" from="VBoxContainer/back to game" to="." method="_on_back_to_game_pressed"]
 [connection signal="pressed" from="VBoxContainer/main menu" to="." method="_on_main_menu_pressed"]

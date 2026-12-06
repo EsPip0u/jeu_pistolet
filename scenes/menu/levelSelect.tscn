@@ -72,7 +72,7 @@ offset_top = -43.0
 offset_right = 175.0
 grow_vertical = 0
 theme_override_font_sizes/font_size = 25
-text = "<- main menu"
+text = "back"
 
 [connection signal="pressed" from="HBoxContainer/left" to="." method="_on_left_pressed"]
 [connection signal="pressed" from="HBoxContainer/VBoxContainer/play" to="." method="_on_play_pressed"]
