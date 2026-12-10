@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://bc5oddl12cf66"]
 
 [ext_resource type="PackedScene" uid="uid://bi1ha2cdrd1jk" path="res://scenes/player.tscn" id="1_ijlhg"]
+[ext_resource type="PackedScene" uid="uid://cs2mhyvfelqk8" path="res://scenes/level/tuto.glb" id="1_vn3yi"]
+[ext_resource type="Material" uid="uid://dwy6gaass5lth" path="res://material/tuto.tres" id="2_monrq"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a202f"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -23,15 +25,13 @@ environment = SubResource("Environment_a0tk4")
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
 shadow_enabled = true
 
-[node name="Sol" type="CSGBox3D" parent="." unique_id=719117718]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23530197, 0.0057801604, -1.2740479)
-use_collision = true
-size = Vector3(91.33276, 0.61279297, 94.42096)
+[node name="tuto" parent="." unique_id=1567599931 instance=ExtResource("1_vn3yi")]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 2, 0, 0, 0)
 
-[node name="cube" type="CSGBox3D" parent="." unique_id=312869722]
-transform = Transform3D(-0.5267009, 0, 0.8500506, 0, 1, 0, -0.8500506, 0, -0.5267009, 25.21241, 2.798214, -25.25388)
-use_collision = true
-size = Vector3(35.076508, 6.397064, 22.972351)
+[node name="Cube_010" parent="tuto" index="0" unique_id=1016145542]
+surface_material_override/0 = ExtResource("2_monrq")
 
 [node name="player" parent="." unique_id=1339257197 instance=ExtResource("1_ijlhg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.8934193, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, 0)
+
+[editable path="tuto"]

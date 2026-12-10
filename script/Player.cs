@@ -4,8 +4,8 @@ using System;
 public partial class Player : CharacterBody3D
 {
 	// mouvement
-	public float Speed = 5.0f;
-	public float JumpVelocity = 4.5f;
+	public float Speed = 10f;
+	public float JumpVelocity = 6.5f;
 	// camera
 	[Export] public float mouseSensitivity = 0.25f;
 	public Camera3D camera;
@@ -34,16 +34,6 @@ public partial class Player : CharacterBody3D
 		{
 			velocity += GetGravity() * (float)delta;
 		}
-		if (Input.IsActionPressed("run"))
-		{
-			Speed = 10.0f;
-		}
-		else
-		{
-			Speed = 5.0f;
-		}
-		float targetFov = Input.IsActionPressed("run") ? 80f : 60f;
-		camera.Fov = Mathf.Lerp(camera.Fov, targetFov, (float)delta * 8f);
 		if (Input.IsActionJustPressed("jump") && IsOnFloor())
 		{
 			velocity.Y = JumpVelocity;
