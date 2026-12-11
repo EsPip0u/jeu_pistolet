@@ -4,12 +4,12 @@ using System;
 public partial class Player : CharacterBody3D
 {
 	// mouvement
-	public float Speed = 10f;
+	public float Speed = 9f;
+	public float maxSpeed = 13f;
 	public float JumpVelocity = 6.5f;
 	// camera
 	[Export] public float mouseSensitivity = 0.25f;
 	public Camera3D camera;
-	private float fov = 60f;
 	public override void _Ready()
 	{
 		camera = GetNode<Camera3D>("Camera3D");
@@ -46,11 +46,15 @@ public partial class Player : CharacterBody3D
 		{
 			velocity.X = direction.X * Speed;
 			velocity.Z = direction.Z * Speed;
+			camera.Fov = Mathf.Lerp(camera.Fov, 80, (float)delta * 0.5f);
+			Speed = Mathf.MoveToward(Speed, maxSpeed, 0.1f);
 		}
 		else
 		{
 			velocity.X = Mathf.MoveToward(Velocity.X, 0, Speed);
 			velocity.Z = Mathf.MoveToward(Velocity.Z, 0, Speed);
+			camera.Fov = Mathf.Lerp(camera.Fov, 60, (float)delta * 10f);
+			Speed = Mathf.MoveToward(Speed, 9f, 0.1f);
 		}
 		Velocity = velocity;
 		MoveAndSlide();

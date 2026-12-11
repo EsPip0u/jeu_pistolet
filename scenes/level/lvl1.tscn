@@ -1,8 +1,7 @@
 [gd_scene format=3 uid="uid://bc5oddl12cf66"]
 
 [ext_resource type="PackedScene" uid="uid://bi1ha2cdrd1jk" path="res://scenes/player.tscn" id="1_ijlhg"]
-[ext_resource type="PackedScene" uid="uid://cs2mhyvfelqk8" path="res://scenes/level/tuto.glb" id="1_vn3yi"]
-[ext_resource type="Material" uid="uid://dwy6gaass5lth" path="res://material/tuto.tres" id="2_monrq"]
+[ext_resource type="PackedScene" uid="uid://u4t4oewm1t4f" path="res://scenes/level/tuto.glb" id="1_vn3yi"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a202f"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -25,13 +24,8 @@ environment = SubResource("Environment_a0tk4")
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
 shadow_enabled = true
 
-[node name="tuto" parent="." unique_id=1567599931 instance=ExtResource("1_vn3yi")]
-transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 2, 0, 0, 0)
-
-[node name="Cube_010" parent="tuto" index="0" unique_id=1016145542]
-surface_material_override/0 = ExtResource("2_monrq")
+[node name="tuto" parent="." unique_id=1960018171 instance=ExtResource("1_vn3yi")]
+transform = Transform3D(-2, 0, -4.5298742e-07, 0, 1, 0, 3.019916e-07, 0, -3, 0, 0, -1)
 
 [node name="player" parent="." unique_id=1339257197 instance=ExtResource("1_ijlhg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, 0)
-
-[editable path="tuto"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)

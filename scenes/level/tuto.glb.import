@@ -3,7 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://cs2mhyvfelqk8"
+uid="uid://u4t4oewm1t4f"
 path="res://.godot/imported/tuto.glb-b17cf691ba67fc996feac6f91d9eb5b0.scn"
 
 [deps]
@@ -40,17 +40,6 @@ materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
 _subresources={
-"materials": {
-"@MATERIAL:0": {
-"use_external/enabled": true,
-"use_external/path": "uid://dwy6gaass5lth"
-},
-"Material": {
-"use_external/enabled": true,
-"use_external/fallback_path": "res://material/tuto.tres",
-"use_external/path": "uid://dwy6gaass5lth"
-}
-},
 "nodes": {
 "PATH:Cube_010": {
 "generate/physics": true
