@@ -3,17 +3,20 @@ using System;
 
 public partial class Player : CharacterBody3D
 {
-	// mouvement
-	public float Speed = 9f;
-	public float maxSpeed = 13f;
-	public float JumpVelocity = 6.5f;
-	// camera
-	[Export] public float mouseSensitivity = 0.25f;
 	public Camera3D camera;
+	public float mouseSensitivity = 0.25f;
+	public float JumpVelocity = 6.5f;
+	public static float Speed = 6f;
+	public float maxSpeed = 10f;
+	public float fov = 90f;
+	public float maxFov = 115f;
+
 	public override void _Ready()
 	{
 		camera = GetNode<Camera3D>("Camera3D");
+		Input.MouseMode = Input.MouseModeEnum.Captured;
 	}
+
 	public override void _Input(InputEvent @event)
 	{
 		if (@event is InputEventMouseMotion mouseMotion)
@@ -25,38 +28,53 @@ public partial class Player : CharacterBody3D
 			camera.Rotation = rot;
 		}
 	}
-	// mouvement
+
 	public override void _PhysicsProcess(double delta)
 	{
 		Vector3 velocity = Velocity;
-		// Add the gravity.
+
+		//jump and gravity
 		if (!IsOnFloor())
 		{
 			velocity += GetGravity() * (float)delta;
 		}
-		if (Input.IsActionJustPressed("jump") && IsOnFloor())
+		else if (Input.IsActionJustPressed("jump"))
 		{
 			velocity.Y = JumpVelocity;
 		}
-		// Get the input direction and handle the movement/deceleration.
-		// As good practice, you should replace UI actions with custom gameplay actions.
+
+		//movement
 		Vector2 inputDir = Input.GetVector("left", "right", "up", "down");
 		Vector3 direction = (Transform.Basis * new Vector3(inputDir.X, 0, inputDir.Y)).Normalized();
+
+		//acceleration and deceleration
 		if (direction != Vector3.Zero)
 		{
 			velocity.X = direction.X * Speed;
 			velocity.Z = direction.Z * Speed;
-			camera.Fov = Mathf.Lerp(camera.Fov, 80, (float)delta * 0.5f);
-			Speed = Mathf.MoveToward(Speed, maxSpeed, 0.1f);
+			Speed = Mathf.MoveToward(Speed, maxSpeed, (float)delta * 5f);
 		}
 		else
 		{
-			velocity.X = Mathf.MoveToward(Velocity.X, 0, Speed);
-			velocity.Z = Mathf.MoveToward(Velocity.Z, 0, Speed);
-			camera.Fov = Mathf.Lerp(camera.Fov, 60, (float)delta * 10f);
-			Speed = Mathf.MoveToward(Speed, 9f, 0.1f);
+			velocity.X = Mathf.MoveToward(velocity.X, 0, Speed);
+			velocity.Z = Mathf.MoveToward(velocity.Z, 0, Speed);
+			Speed = Mathf.MoveToward(Speed, 6f, 20f * (float)delta);
 		}
 		Velocity = velocity;
 		MoveAndSlide();
+		fovEffect((float)delta);
+	}
+
+	//fov effect
+	private void fovEffect(float delta)
+	{
+		float currentSpeed = Velocity.Length();
+		float speedFactor = Mathf.Clamp(
+			Mathf.Remap(currentSpeed, 0f, maxSpeed, 0.0f, 1.0f)
+			,0.0f, 1.0f
+		);
+		float accelerationExpo = Mathf.Pow(speedFactor, 1.5f);
+		float  targetFov = Mathf.Lerp(fov, maxFov, accelerationExpo);
+		camera.Fov = Mathf.Lerp(camera.Fov, targetFov, 1.0f - Mathf.Exp(-12f * delta));
 	}
 }
