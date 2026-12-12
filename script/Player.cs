@@ -4,10 +4,10 @@ using System;
 public partial class Player : CharacterBody3D
 {
 	public Camera3D camera;
-	public float mouseSensitivity = 0.25f;
+	public static float mouseSensitivity = 0.25f;
 	public float JumpVelocity = 6.5f;
 	public static float Speed = 6f;
-	public float maxSpeed = 10f;
+	[Export] public float maxSpeed = 10f;
 	public float fov = 90f;
 	public float maxFov = 115f;
 

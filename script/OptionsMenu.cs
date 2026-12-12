@@ -33,4 +33,8 @@ public partial class OptionsMenu : Control
 			DisplayServer.WindowSetMode(DisplayServer.WindowMode.Windowed);
 		}
 	}
+	public void _on_sensitivity_value_changed(float value)
+	{
+		Player.mouseSensitivity = value;
+	}
 }
