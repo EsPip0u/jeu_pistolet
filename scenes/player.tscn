@@ -5,9 +5,8 @@
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8lnjg"]
 
-[node name="player" type="CharacterBody3D" unique_id=1339257197]
+[node name="player" type="CharacterBody3D" unique_id=1339257197 groups=["Player"]]
 script = ExtResource("1_kvwnv")
-mouseSensitivity = 0.2
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1984160193]
 shape = SubResource("CapsuleShape3D_8lnjg")

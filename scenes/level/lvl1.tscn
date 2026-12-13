@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://bc5oddl12cf66"]
 
 [ext_resource type="PackedScene" uid="uid://bi1ha2cdrd1jk" path="res://scenes/player.tscn" id="1_ijlhg"]
-[ext_resource type="PackedScene" uid="uid://u4t4oewm1t4f" path="res://scenes/level/tuto.glb" id="1_vn3yi"]
+[ext_resource type="PackedScene" uid="uid://bdrd8pwaojujd" path="res://scenes/deathbox.tscn" id="2_vn3yi"]
+[ext_resource type="PackedScene" uid="uid://b1v7kg83erhps" path="res://scenes/level/model3D_lvl/tuto.glb" id="3_monrq"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a202f"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -24,8 +25,9 @@ environment = SubResource("Environment_a0tk4")
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
 shadow_enabled = true
 
-[node name="tuto" parent="." unique_id=1960018171 instance=ExtResource("1_vn3yi")]
-transform = Transform3D(-2, 0, -4.5298742e-07, 0, 1, 0, 3.019916e-07, 0, -3, 0, 0, -1)
-
 [node name="player" parent="." unique_id=1339257197 instance=ExtResource("1_ijlhg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+transform = Transform3D(-1, 1.5285484e-14, -8.742278e-08, 0, 1, 1.7484555e-07, 8.742278e-08, 1.7484555e-07, -1, 0, 18.338982, 33)
+
+[node name="tuto" parent="." unique_id=2078277980 instance=ExtResource("3_monrq")]
+
+[node name="deathBox void" parent="." unique_id=568417948 instance=ExtResource("2_vn3yi")]

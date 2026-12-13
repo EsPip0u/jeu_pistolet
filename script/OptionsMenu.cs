@@ -3,6 +3,7 @@ using System;
 
 public partial class OptionsMenu : Control
 {
+	public static bool autoRestart;
 	public void _on_back_pressed()
 	{
 		GetTree().ChangeSceneToFile("res://scenes/menu/mainMenu.tscn");
@@ -36,5 +37,9 @@ public partial class OptionsMenu : Control
 	public void _on_sensitivity_value_changed(float value)
 	{
 		Player.mouseSensitivity = value;
+	}
+	public void _on_auto_restart_toggled(bool on)
+	{
+		autoRestart = on;
 	}
 }

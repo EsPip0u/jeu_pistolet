@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://u4t4oewm1t4f"
-path="res://.godot/imported/tuto.glb-b17cf691ba67fc996feac6f91d9eb5b0.scn"
+uid="uid://b1v7kg83erhps"
+path="res://.godot/imported/tuto.glb-9dc179c3c19812876963db6a53063bc0.scn"
 
 [deps]
 
-source_file="res://scenes/level/tuto.glb"
-dest_files=["res://.godot/imported/tuto.glb-b17cf691ba67fc996feac6f91d9eb5b0.scn"]
+source_file="res://scenes/level/model3D_lvl/tuto.glb"
+dest_files=["res://.godot/imported/tuto.glb-9dc179c3c19812876963db6a53063bc0.scn"]
 
 [params]
 

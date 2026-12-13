@@ -7,7 +7,11 @@ public partial class LevelSelect : Control
 	static public Dictionary<int, (string, string)> listeLevels { get; set; } = new()
 	{
 		{1, ("niveau 1", "res://scenes/level/lvl1.tscn") },
-		{2, ("niveau 2", "res://scenes/level/lvl2.tscn") }
+		{2, ("niveau 2", "res://scenes/level/lvl2.tscn") },
+		{3, ("niveau 3", "res://scenes/level/lvl3.tscn") },
+		{4, ("niveau 4", "res://scenes/level/lvl4.tscn") },
+		{5, ("niveau 5", "res://scenes/level/lvl5.tscn") },
+		{6, ("niveau 6", "res://scenes/level/lvl6.tscn") }
 	};
 	static public int currentLevel = 1;
 	[Export] private Label levelName;

@@ -4,21 +4,38 @@ using System;
 public partial class InGameMenu : Control
 {
 	[Export]public Control menu;
-	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
 	{
 		Input.MouseMode = Input.MouseModeEnum.Captured;
 		ProcessMode = ProcessModeEnum.Always;
 		menu.Visible = false;
 	}
-
-	// Called every frame. 'delta' is the elapsed time since the previous frame.
 	public override void _Process(double delta)
 	{
-		if (Input.IsActionJustPressed("ui_cancel"))
-		{
+		if (Input.IsActionJustPressed("ui_cancel") || Deathbox.dead)
+		{	
+			//active back to game
 			GetTree().Paused = !GetTree().Paused;
-			menu.Visible = !menu.Visible;
+			if (Deathbox.dead){
+				GetTree().Paused = true;
+				//Deathbox.dead = false;
+				if (OptionsMenu.autoRestart)
+				{
+					GetTree().Paused = false;
+					menu.Visible = false;
+					Input.MouseMode = Input.MouseModeEnum.Captured;
+					GetTree().ChangeSceneToFile(LevelSelect.listeLevels[LevelSelect.currentLevel].Item2);
+				}
+				else
+				{
+					//desactive back to game
+					menu.Visible = true;
+				}
+			}
+			else
+			{
+				menu.Visible = !menu.Visible;
+			}
 			if (menu.Visible)
 			{
 				Input.MouseMode = Input.MouseModeEnum.Visible;
@@ -26,7 +43,7 @@ public partial class InGameMenu : Control
 			else
 			{
 				Input.MouseMode = Input.MouseModeEnum.Captured;
-			}	
+			}
 		}
 	}
 	public void _on_back_to_game_pressed()

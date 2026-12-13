@@ -8,8 +8,8 @@ public partial class Player : CharacterBody3D
 	public float JumpVelocity = 6.5f;
 	public static float Speed = 6f;
 	[Export] public float maxSpeed = 10f;
-	public float fov = 90f;
-	public float maxFov = 115f;
+	public float fov = 85f;
+	public float maxFov = 110f;
 
 	public override void _Ready()
 	{

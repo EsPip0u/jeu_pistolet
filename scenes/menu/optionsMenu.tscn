@@ -27,16 +27,16 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -183.75
-offset_top = -202.0
+offset_top = -265.0
 offset_right = 183.75
-offset_bottom = 202.0
+offset_bottom = 266.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 40
 
 [node name="sound" type="VBoxContainer" parent="options" unique_id=314416569]
 layout_mode = 2
-theme_override_constants/separation = 20
+theme_override_constants/separation = 15
 
 [node name="sound settings" type="Label" parent="options/sound" unique_id=766143387]
 layout_mode = 2
@@ -93,24 +93,22 @@ value = 1.0
 
 [node name="graphics" type="VBoxContainer" parent="options" unique_id=179301344]
 layout_mode = 2
-theme_override_constants/separation = 20
+theme_override_constants/separation = 15
 
-[node name="graphics settings" type="Label" parent="options/graphics" unique_id=1893484486]
+[node name="Label" type="Label" parent="options/graphics" unique_id=1893484486]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "graphics settings"
 
-[node name="fullscreen" type="HBoxContainer" parent="options/graphics" unique_id=1962426397]
-layout_mode = 2
-
-[node name="fullscreen" type="CheckButton" parent="options/graphics/fullscreen" unique_id=1603892185]
+[node name="fullscreen" type="CheckButton" parent="options/graphics" unique_id=1603892185]
 layout_mode = 2
 text = "fullscreen "
 
 [node name="control" type="VBoxContainer" parent="options" unique_id=2044021197]
 layout_mode = 2
+theme_override_constants/separation = 15
 
-[node name="control" type="Label" parent="options/control" unique_id=716140387]
+[node name="Label" type="Label" parent="options/control" unique_id=716140387]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "control"
@@ -129,6 +127,19 @@ max_value = 2.0
 step = 0.05
 value = 0.25
 
+[node name="gameplay" type="VBoxContainer" parent="options" unique_id=678692526]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Label" type="Label" parent="options/gameplay" unique_id=172393958]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Gameplay"
+
+[node name="auto restart" type="CheckButton" parent="options/gameplay" unique_id=2044653029]
+layout_mode = 2
+text = "auto restart "
+
 [node name="back" type="Button" parent="." unique_id=1620548025]
 layout_mode = 1
 anchors_preset = 2
@@ -143,6 +154,7 @@ text = "back"
 [connection signal="value_changed" from="options/sound/global volume/globalVolume" to="." method="_on_global_volume_value_changed"]
 [connection signal="value_changed" from="options/sound/music/music" to="." method="_on_music_value_changed"]
 [connection signal="value_changed" from="options/sound/sound effect/soundEffect" to="." method="_on_sound_effect_value_changed"]
-[connection signal="toggled" from="options/graphics/fullscreen/fullscreen" to="." method="_on_fullscreen_toggled"]
+[connection signal="toggled" from="options/graphics/fullscreen" to="." method="_on_fullscreen_toggled"]
 [connection signal="value_changed" from="options/control/HBoxContainer/sensitivity" to="." method="_on_sensitivity_value_changed"]
+[connection signal="toggled" from="options/gameplay/auto restart" to="." method="_on_auto_restart_toggled"]
 [connection signal="pressed" from="back" to="." method="_on_back_pressed"]
