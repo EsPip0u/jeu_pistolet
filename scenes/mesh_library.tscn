@@ -1,34 +1,34 @@
 [gd_scene format=3 uid="uid://bik38kgvfxejy"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_5q8s2"]
-size = Vector3(2, 15, 2)
+size = Vector3(2, 18, 2)
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_lk6o6"]
-data = PackedVector3Array(-1, 7.5, 1, 1, 7.5, 1, -1, -7.5, 1, 1, 7.5, 1, 1, -7.5, 1, -1, -7.5, 1, 1, 7.5, -1, -1, 7.5, -1, 1, -7.5, -1, -1, 7.5, -1, -1, -7.5, -1, 1, -7.5, -1, 1, 7.5, 1, 1, 7.5, -1, 1, -7.5, 1, 1, 7.5, -1, 1, -7.5, -1, 1, -7.5, 1, -1, 7.5, -1, -1, 7.5, 1, -1, -7.5, -1, -1, 7.5, 1, -1, -7.5, 1, -1, -7.5, -1, 1, 7.5, 1, -1, 7.5, 1, 1, 7.5, -1, -1, 7.5, 1, -1, 7.5, -1, 1, 7.5, -1, -1, -7.5, 1, 1, -7.5, 1, -1, -7.5, -1, 1, -7.5, 1, 1, -7.5, -1, -1, -7.5, -1)
+data = PackedVector3Array(-1, 9, 1, 1, 9, 1, -1, -9, 1, 1, 9, 1, 1, -9, 1, -1, -9, 1, 1, 9, -1, -1, 9, -1, 1, -9, -1, -1, 9, -1, -1, -9, -1, 1, -9, -1, 1, 9, 1, 1, 9, -1, 1, -9, 1, 1, 9, -1, 1, -9, -1, 1, -9, 1, -1, 9, -1, -1, 9, 1, -1, -9, -1, -1, 9, 1, -1, -9, 1, -1, -9, -1, 1, 9, 1, -1, 9, 1, 1, 9, -1, -1, 9, 1, -1, 9, -1, 1, 9, -1, -1, -9, 1, 1, -9, 1, -1, -9, -1, 1, -9, 1, 1, -9, -1, -1, -9, -1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_tadcl"]
-size = Vector3(2, 9.6, 2)
+size = Vector3(2, 12.6, 2)
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_06rdc"]
-data = PackedVector3Array(-1, 4.7999997, 1, 1, 4.7999997, 1, -1, -4.7999997, 1, 1, 4.7999997, 1, 1, -4.7999997, 1, -1, -4.7999997, 1, 1, 4.7999997, -1, -1, 4.7999997, -1, 1, -4.7999997, -1, -1, 4.7999997, -1, -1, -4.7999997, -1, 1, -4.7999997, -1, 1, 4.7999997, 1, 1, 4.7999997, -1, 1, -4.7999997, 1, 1, 4.7999997, -1, 1, -4.7999997, -1, 1, -4.7999997, 1, -1, 4.7999997, -1, -1, 4.7999997, 1, -1, -4.7999997, -1, -1, 4.7999997, 1, -1, -4.7999997, 1, -1, -4.7999997, -1, 1, 4.7999997, 1, -1, 4.7999997, 1, 1, 4.7999997, -1, -1, 4.7999997, 1, -1, 4.7999997, -1, 1, 4.7999997, -1, -1, -4.7999997, 1, 1, -4.7999997, 1, -1, -4.7999997, -1, 1, -4.7999997, 1, 1, -4.7999997, -1, -1, -4.7999997, -1)
+data = PackedVector3Array(-1, 6.2999997, 1, 1, 6.2999997, 1, -1, -6.2999997, 1, 1, 6.2999997, 1, 1, -6.2999997, 1, -1, -6.2999997, 1, 1, 6.2999997, -1, -1, 6.2999997, -1, 1, -6.2999997, -1, -1, 6.2999997, -1, -1, -6.2999997, -1, 1, -6.2999997, -1, 1, 6.2999997, 1, 1, 6.2999997, -1, 1, -6.2999997, 1, 1, 6.2999997, -1, 1, -6.2999997, -1, 1, -6.2999997, 1, -1, 6.2999997, -1, -1, 6.2999997, 1, -1, -6.2999997, -1, -1, 6.2999997, 1, -1, -6.2999997, 1, -1, -6.2999997, -1, 1, 6.2999997, 1, -1, 6.2999997, 1, 1, 6.2999997, -1, -1, 6.2999997, 1, -1, 6.2999997, -1, 1, 6.2999997, -1, -1, -6.2999997, 1, 1, -6.2999997, 1, -1, -6.2999997, -1, 1, -6.2999997, 1, 1, -6.2999997, -1, -1, -6.2999997, -1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_dvyy0"]
-size = Vector3(2, 7.8, 2)
+size = Vector3(2, 10.8, 2)
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_4w4gy"]
-data = PackedVector3Array(-1, 3.8999999, 1, 1, 3.8999999, 1, -1, -3.8999999, 1, 1, 3.8999999, 1, 1, -3.8999999, 1, -1, -3.8999999, 1, 1, 3.8999999, -1, -1, 3.8999999, -1, 1, -3.8999999, -1, -1, 3.8999999, -1, -1, -3.8999999, -1, 1, -3.8999999, -1, 1, 3.8999999, 1, 1, 3.8999999, -1, 1, -3.8999999, 1, 1, 3.8999999, -1, 1, -3.8999999, -1, 1, -3.8999999, 1, -1, 3.8999999, -1, -1, 3.8999999, 1, -1, -3.8999999, -1, -1, 3.8999999, 1, -1, -3.8999999, 1, -1, -3.8999999, -1, 1, 3.8999999, 1, -1, 3.8999999, 1, 1, 3.8999999, -1, -1, 3.8999999, 1, -1, 3.8999999, -1, 1, 3.8999999, -1, -1, -3.8999999, 1, 1, -3.8999999, 1, -1, -3.8999999, -1, 1, -3.8999999, 1, 1, -3.8999999, -1, -1, -3.8999999, -1)
+data = PackedVector3Array(-1, 5.4, 1, 1, 5.4, 1, -1, -5.4, 1, 1, 5.4, 1, 1, -5.4, 1, -1, -5.4, 1, 1, 5.4, -1, -1, 5.4, -1, 1, -5.4, -1, -1, 5.4, -1, -1, -5.4, -1, 1, -5.4, -1, 1, 5.4, 1, 1, 5.4, -1, 1, -5.4, 1, 1, 5.4, -1, 1, -5.4, -1, 1, -5.4, 1, -1, 5.4, -1, -1, 5.4, 1, -1, -5.4, -1, -1, 5.4, 1, -1, -5.4, 1, -1, -5.4, -1, 1, 5.4, 1, -1, 5.4, 1, 1, 5.4, -1, -1, 5.4, 1, -1, 5.4, -1, 1, 5.4, -1, -1, -5.4, 1, 1, -5.4, 1, -1, -5.4, -1, 1, -5.4, 1, 1, -5.4, -1, -1, -5.4, -1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_8lnjg"]
-size = Vector3(2, 6, 2)
+size = Vector3(2, 9, 2)
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_djgao"]
-data = PackedVector3Array(-1, 3, 1, 1, 3, 1, -1, -3, 1, 1, 3, 1, 1, -3, 1, -1, -3, 1, 1, 3, -1, -1, 3, -1, 1, -3, -1, -1, 3, -1, -1, -3, -1, 1, -3, -1, 1, 3, 1, 1, 3, -1, 1, -3, 1, 1, 3, -1, 1, -3, -1, 1, -3, 1, -1, 3, -1, -1, 3, 1, -1, -3, -1, -1, 3, 1, -1, -3, 1, -1, -3, -1, 1, 3, 1, -1, 3, 1, 1, 3, -1, -1, 3, 1, -1, 3, -1, 1, 3, -1, -1, -3, 1, 1, -3, 1, -1, -3, -1, 1, -3, 1, 1, -3, -1, -1, -3, -1)
+data = PackedVector3Array(-1, 4.5, 1, 1, 4.5, 1, -1, -4.5, 1, 1, 4.5, 1, 1, -4.5, 1, -1, -4.5, 1, 1, 4.5, -1, -1, 4.5, -1, 1, -4.5, -1, -1, 4.5, -1, -1, -4.5, -1, 1, -4.5, -1, 1, 4.5, 1, 1, 4.5, -1, 1, -4.5, 1, 1, 4.5, -1, 1, -4.5, -1, 1, -4.5, 1, -1, 4.5, -1, -1, 4.5, 1, -1, -4.5, -1, -1, 4.5, 1, -1, -4.5, 1, -1, -4.5, -1, 1, 4.5, 1, -1, 4.5, 1, 1, 4.5, -1, -1, 4.5, 1, -1, 4.5, -1, 1, 4.5, -1, -1, -4.5, 1, 1, -4.5, 1, -1, -4.5, -1, 1, -4.5, 1, 1, -4.5, -1, -1, -4.5, -1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_hsemh"]
-size = Vector3(2, 4.2, 2)
+size = Vector3(2, 7.2, 2)
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_s3a7k"]
-data = PackedVector3Array(-1, 2.1, 1, 1, 2.1, 1, -1, -2.1, 1, 1, 2.1, 1, 1, -2.1, 1, -1, -2.1, 1, 1, 2.1, -1, -1, 2.1, -1, 1, -2.1, -1, -1, 2.1, -1, -1, -2.1, -1, 1, -2.1, -1, 1, 2.1, 1, 1, 2.1, -1, 1, -2.1, 1, 1, 2.1, -1, 1, -2.1, -1, 1, -2.1, 1, -1, 2.1, -1, -1, 2.1, 1, -1, -2.1, -1, -1, 2.1, 1, -1, -2.1, 1, -1, -2.1, -1, 1, 2.1, 1, -1, 2.1, 1, 1, 2.1, -1, -1, 2.1, 1, -1, 2.1, -1, 1, 2.1, -1, -1, -2.1, 1, 1, -2.1, 1, -1, -2.1, -1, 1, -2.1, 1, 1, -2.1, -1, -1, -2.1, -1)
+data = PackedVector3Array(-1, 3.6, 1, 1, 3.6, 1, -1, -3.6, 1, 1, 3.6, 1, 1, -3.6, 1, -1, -3.6, 1, 1, 3.6, -1, -1, 3.6, -1, 1, -3.6, -1, -1, 3.6, -1, -1, -3.6, -1, 1, -3.6, -1, 1, 3.6, 1, 1, 3.6, -1, 1, -3.6, 1, 1, 3.6, -1, 1, -3.6, -1, 1, -3.6, 1, -1, 3.6, -1, -1, 3.6, 1, -1, -3.6, -1, -1, 3.6, 1, -1, -3.6, 1, -1, -3.6, -1, 1, 3.6, 1, -1, 3.6, 1, 1, 3.6, -1, -1, 3.6, 1, -1, 3.6, -1, 1, 3.6, -1, -1, -3.6, 1, 1, -3.6, 1, -1, -3.6, -1, 1, -3.6, 1, 1, -3.6, -1, -1, -3.6, -1)
 
 [node name="Node3D" type="Node3D" unique_id=1379880281]
 
@@ -36,43 +36,43 @@ data = PackedVector3Array(-1, 2.1, 1, 1, 2.1, 1, -1, -2.1, 1, 1, 2.1, 1, 1, -2.1
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 mesh = SubResource("BoxMesh_5q8s2")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="wall" unique_id=517466328]
+[node name="StaticBody3D" type="StaticBody3D" parent="wall" unique_id=1550099365]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="wall/StaticBody3D" unique_id=320036223]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall/StaticBody3D" unique_id=1790929731]
 shape = SubResource("ConcavePolygonShape3D_lk6o6")
 
 [node name="floor2" type="MeshInstance3D" parent="." unique_id=385513399]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 0)
 mesh = SubResource("BoxMesh_tadcl")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="floor2" unique_id=903367441]
+[node name="StaticBody3D" type="StaticBody3D" parent="floor2" unique_id=542006139]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="floor2/StaticBody3D" unique_id=1377079362]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor2/StaticBody3D" unique_id=1862079489]
 shape = SubResource("ConcavePolygonShape3D_06rdc")
 
 [node name="floor1" type="MeshInstance3D" parent="." unique_id=2043658203]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
 mesh = SubResource("BoxMesh_dvyy0")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="floor1" unique_id=220273474]
+[node name="StaticBody3D" type="StaticBody3D" parent="floor1" unique_id=1162247505]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="floor1/StaticBody3D" unique_id=2124052660]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor1/StaticBody3D" unique_id=1078579573]
 shape = SubResource("ConcavePolygonShape3D_4w4gy")
 
 [node name="ground" type="MeshInstance3D" parent="." unique_id=580642314]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
 mesh = SubResource("BoxMesh_8lnjg")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="ground" unique_id=87432822]
+[node name="StaticBody3D" type="StaticBody3D" parent="ground" unique_id=384789815]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="ground/StaticBody3D" unique_id=2083402446]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ground/StaticBody3D" unique_id=609315078]
 shape = SubResource("ConcavePolygonShape3D_djgao")
 
 [node name="floor-1" type="MeshInstance3D" parent="." unique_id=451370114]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
 mesh = SubResource("BoxMesh_hsemh")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="floor-1" unique_id=1678891551]
+[node name="StaticBody3D" type="StaticBody3D" parent="floor-1" unique_id=1841834281]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="floor-1/StaticBody3D" unique_id=1705572780]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor-1/StaticBody3D" unique_id=374979001]
 shape = SubResource("ConcavePolygonShape3D_s3a7k")

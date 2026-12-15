@@ -68,7 +68,8 @@ public partial class Player : CharacterBody3D
 	//fov effect
 	private void fovEffect(float delta)
 	{
-		float currentSpeed = Velocity.Length();
+		Vector2 horizontalVelocity = new Vector2(Velocity.X, Velocity.Z);
+		float currentSpeed = horizontalVelocity.Length();
 		float speedFactor = Mathf.Clamp(
 			Mathf.Remap(currentSpeed, 0f, maxSpeed, 0.0f, 1.0f)
 			,0.0f, 1.0f

@@ -4,6 +4,7 @@ using System;
 public partial class InGameMenu : Control
 {
 	[Export]public Control menu;
+	[Export]public Button backToGame;
 	public override void _Ready()
 	{
 		Input.MouseMode = Input.MouseModeEnum.Captured;
@@ -28,12 +29,13 @@ public partial class InGameMenu : Control
 				}
 				else
 				{
-					//desactive back to game
+					backToGame.Disabled = true;
 					menu.Visible = true;
 				}
 			}
 			else
-			{
+			{	
+				backToGame.Disabled = false;
 				menu.Visible = !menu.Visible;
 			}
 			if (menu.Visible)

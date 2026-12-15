@@ -1,0 +1,17 @@
+Obligatoire:
+
+- système de tir
+- chronomètre
+- sauvegarde
+- effet de camera
+- DA
+
+
+A voir plus tard:
+
+- glissade
+- course sur les mur
+- wall jump
+- zone qui attire (plafonds sol ou coté)
+- plusieurs arme (différente cadence de tir / taille chargeur / précision)
+- score en fonction du temps et précision
